@@ -4,7 +4,9 @@ title: "Data and code for: How reliable are machine-learning land use and land c
 type: dataset
 version: 1.0.0
 date-released: 2027-01-01
-license: MIT
+license:
+  - CC-BY-4.0
+  - MIT
 authors:
   - family-names: Partheepan
     given-names: Kulasegaram

@@ -1,0 +1,35 @@
+{
+  "title": "Data and code for: How reliable are machine-learning land use and land cover maps? A meta-analysis of reported accuracy, model family and validation design",
+  "upload_type": "dataset",
+  "description": "<p>Data, analysis code, review protocol and figures for a PRISMA 2020 random-effects meta-analysis of the overall accuracy reported by 122 open-access studies (2010-2025) of machine-learning and deep-learning land use and land cover mapping. Sources: DOAJ and Europe PMC, searched on 29 October 2026.</p><p>Contents: screening decisions for 4,225 unique records; 222 model-level accuracy estimates and 122 primary estimates with validation design, model family and quality scores; paired within-study contrasts; the time-stamped protocol with amendments and all screening logs; Python code that regenerates every number and figure in the manuscript (<code>reproduce.py</code>); manuscript figures. Full texts of the included articles are not redistributed.</p><p>Licences: data, protocol and figures CC BY 4.0; code MIT.</p>",
+  "creators": [
+    {
+      "name": "Partheepan, Kulasegaram",
+      "affiliation": "United Nations Development Programme (UNDP), Batticaloa, Sri Lanka",
+      "orcid": "0000-0002-9723-5126"
+    },
+    {
+      "name": "Sarawana, Priyatharsan Hemija",
+      "affiliation": "Swamy Vipulananda Institute of Aesthetic Studies, Eastern University, Sri Lanka",
+      "orcid": "0009-0001-8824-2391"
+    },
+    {
+      "name": "Murgante, Beniamino",
+      "affiliation": "University of Basilicata, Italy",
+      "orcid": "0000-0003-2409-5959"
+    }
+  ],
+  "keywords": [
+    "meta-analysis",
+    "land use and land cover",
+    "machine learning",
+    "deep learning",
+    "accuracy assessment",
+    "validation design",
+    "PRISMA"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "version": "1.0.0",
+  "language": "eng"
+}
