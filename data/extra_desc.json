@@ -1,0 +1,187 @@
+{
+ "family_by_validation_pooled": {
+  "Design-based|Deep learning": {
+   "k": 3,
+   "oa": 81.07868003873365,
+   "lo": 73.55598854612688,
+   "hi": 86.84410065971045
+  },
+  "Design-based|Hybrid/ensemble": {
+   "k": 3,
+   "oa": 92.70337206278666,
+   "lo": 47.697912162020586,
+   "hi": 99.43819330735094
+  },
+  "Design-based|Traditional ML": {
+   "k": 32,
+   "oa": 88.53542463723525,
+   "lo": 84.85714521599489,
+   "hi": 91.41066890064235
+  },
+  "Independent|Deep learning": {
+   "k": 8,
+   "oa": 87.782307547931,
+   "lo": 77.71230126892877,
+   "hi": 93.67292456930679
+  },
+  "Independent|Traditional ML": {
+   "k": 2,
+   "oa": 57.644999999999996
+  },
+  "Internal|Deep learning": {
+   "k": 17,
+   "oa": 95.48940707849366,
+   "lo": 92.5018650101341,
+   "hi": 97.32107229127587
+  },
+  "Internal|Hybrid/ensemble": {
+   "k": 3,
+   "oa": 93.9949056346147,
+   "lo": 55.08839330521508,
+   "hi": 99.5018459195594
+  },
+  "Internal|Traditional ML": {
+   "k": 54,
+   "oa": 92.38525908507962,
+   "lo": 90.62283071578537,
+   "hi": 93.83896098970567
+  }
+ },
+ "median_oa_by_vgr": {
+  "Design-based": [
+   87.765,
+   80.32,
+   92.775,
+   38
+  ],
+  "Independent": [
+   83.67,
+   69.1825,
+   92.64,
+   10
+  ],
+  "Internal": [
+   92.875,
+   88.185,
+   95.0525,
+   74
+  ]
+ },
+ "median_oa_by_family": {
+  "Deep learning": [
+   92.655,
+   82.835,
+   95.16749999999999,
+   28
+  ],
+  "Hybrid/ensemble": [
+   92.86,
+   85.6775,
+   96.855,
+   6
+  ],
+  "Traditional ML": [
+   90.4,
+   85.03,
+   94.215,
+   88
+  ]
+ },
+ "period_family": {
+  "Deep learning": {
+   "2010-2015": 0,
+   "2016-2019": 0,
+   "2020-2025": 28
+  },
+  "Hybrid/ensemble": {
+   "2010-2015": 0,
+   "2016-2019": 1,
+   "2020-2025": 5
+  },
+  "Traditional ML": {
+   "2010-2015": 6,
+   "2016-2019": 13,
+   "2020-2025": 69
+  }
+ },
+ "region_vgr": {
+  "Design-based": {
+   "Africa": 8,
+   "Asia": 19,
+   "Europe": 4,
+   "North America": 4,
+   "Oceania": 0,
+   "South America": 1,
+   "Unspecified": 2
+  },
+  "Independent": {
+   "Africa": 0,
+   "Asia": 3,
+   "Europe": 5,
+   "North America": 0,
+   "Oceania": 2,
+   "South America": 0,
+   "Unspecified": 0
+  },
+  "Internal": {
+   "Africa": 15,
+   "Asia": 41,
+   "Europe": 8,
+   "North America": 5,
+   "Oceania": 1,
+   "South America": 3,
+   "Unspecified": 1
+  }
+ },
+ "spearman_oa_nclasses": {
+  "rho": -0.3174934398915566,
+  "p": 0.00043419985149044263,
+  "k": 119
+ },
+ "nclasses_median": 6.0,
+ "nclasses_iqr": [
+  4.0,
+  8.0
+ ],
+ "alg_tally_primary": {
+  "random forest": 62,
+  "svm": 20,
+  "cnn/u-net/deeplab/resnet/transformer/lstm": 24,
+  "xgboost/gbm/boost": 5,
+  "decision tree/cart": 2,
+  "knn": 2,
+  "ann/mlp": 3,
+  "maxlik/other": 0
+ },
+ "quality_dist": {
+  "3": 4,
+  "4": 9,
+  "5": 42,
+  "6": 46,
+  "7": 17,
+  "8": 4
+ },
+ "period_pooled": {
+  "2010-15": {
+   "k": 6,
+   "oa": 84.75217934159187,
+   "lo": 61.34912125704578,
+   "hi": 95.11342470596055
+  },
+  "2016-19": {
+   "k": 14,
+   "oa": 91.74219709133467,
+   "lo": 88.63565959600625,
+   "hi": 94.05648008722261
+  },
+  "2020-25": {
+   "k": 102,
+   "oa": 91.68767413952666,
+   "lo": 90.07151591774083,
+   "hi": 93.06102135344462
+  }
+ },
+ "nval_le500": 32,
+ "nval_ge1e5": 15,
+ "studies_multi_family": 10
+}

@@ -1,0 +1,112 @@
+{
+ "run_date": "2026-10-29T13:17:39.275857+00:00",
+ "query_note": "same core string for all years; 2000-2019 via year x month partitions (harvest2), 2020-2025 via year x created_date bisection (harvest5)",
+ "doaj_years": {
+  "2000": {
+   "reported_total": 0,
+   "retrieved_unique": 0
+  },
+  "2001": {
+   "reported_total": 0,
+   "retrieved_unique": 0
+  },
+  "2002": {
+   "reported_total": 0,
+   "retrieved_unique": 0
+  },
+  "2003": {
+   "reported_total": 0,
+   "retrieved_unique": 0
+  },
+  "2004": {
+   "reported_total": 0,
+   "retrieved_unique": 0
+  },
+  "2005": {
+   "reported_total": 0,
+   "retrieved_unique": 0
+  },
+  "2006": {
+   "reported_total": 0,
+   "retrieved_unique": 0
+  },
+  "2007": {
+   "reported_total": 0,
+   "retrieved_unique": 0
+  },
+  "2008": {
+   "reported_total": 1,
+   "retrieved_unique": 1
+  },
+  "2009": {
+   "reported_total": 2,
+   "retrieved_unique": 2
+  },
+  "2010": {
+   "reported_total": 2,
+   "retrieved_unique": 2
+  },
+  "2011": {
+   "reported_total": 2,
+   "retrieved_unique": 2
+  },
+  "2012": {
+   "reported_total": 7,
+   "retrieved_unique": 7
+  },
+  "2013": {
+   "reported_total": 10,
+   "retrieved_unique": 10
+  },
+  "2014": {
+   "reported_total": 22,
+   "retrieved_unique": 22
+  },
+  "2015": {
+   "reported_total": 43,
+   "retrieved_unique": 43
+  },
+  "2016": {
+   "reported_total": 70,
+   "retrieved_unique": 70
+  },
+  "2017": {
+   "reported_total": 88,
+   "retrieved_unique": 88
+  },
+  "2018": {
+   "reported_total": 127,
+   "retrieved_unique": 127
+  },
+  "2019": {
+   "reported_total": 226,
+   "retrieved_unique": 226
+  },
+  "2020": {
+   "reported_total": 366,
+   "retrieved_unique": 366
+  },
+  "2021": {
+   "reported_total": 427,
+   "retrieved_unique": 427
+  },
+  "2022": {
+   "reported_total": 512,
+   "retrieved_unique": 512
+  },
+  "2023": {
+   "reported_total": 499,
+   "retrieved_unique": 499
+  },
+  "2024": {
+   "reported_total": 722,
+   "retrieved_unique": 722
+  },
+  "2025": {
+   "reported_total": 1025,
+   "retrieved_unique": 1025
+  }
+ },
+ "total_unique_doaj_ids": 4151,
+ "sum_reported": 4151
+}

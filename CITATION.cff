@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite them as below, and cite the associated article once it is published."
+title: "Data and code for: How reliable are machine-learning land use and land cover maps? A meta-analysis of reported accuracy, model family and validation design"
+type: dataset
+version: 1.0.0
+date-released: 2027-01-01
+license: MIT
+authors:
+  - family-names: Partheepan
+    given-names: Kulasegaram
+    orcid: "https://orcid.org/0000-0002-9723-5126"
+    affiliation: "United Nations Development Programme (UNDP), Batticaloa, Sri Lanka"
+  - family-names: Sarawana
+    given-names: Priyatharsan Hemija
+    orcid: "https://orcid.org/0009-0001-8824-2391"
+    affiliation: "Swamy Vipulananda Institute of Aesthetic Studies, Eastern University, Sri Lanka"
+  - family-names: Murgante
+    given-names: Beniamino
+    orcid: "https://orcid.org/0000-0003-2409-5959"
+    affiliation: "University of Basilicata, Italy"
+keywords:
+  - meta-analysis
+  - land use and land cover
+  - machine learning
+  - deep learning
+  - accuracy assessment
+  - validation

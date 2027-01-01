@@ -1,0 +1,101 @@
+record_id,year,title,rule_code_v2,judged_possibly_eligible
+R01930,2023,"Geospatial Wildfire Risk Assessment from Social, Infrastructural and Environmental Perspectives: A Case Study in Queensland Australia",EX_OFFTOPIC,no
+R03654,2025,"Deep Learning-Based Fusion of Optical, Radar, and LiDAR Data for Advancing Land Monitoring",EX_REVIEW,no
+R01816,2022,"Mapping Soil Organic Carbon Content in Patagonian Forests Based on Climate, Topography and Vegetation Metrics from Satellite Imagery",EX_OFFTOPIC,no
+R02552,2024,Intelligent identification and management of flood risk areas in high-density blocks from the perspective of flood regulation supply and demand matching,EX_OFFTOPIC,no
+R02942,2024,Flash flood prediction modeling in the hilly regions of Southeastern Bangladesh: A machine learning attempt on present and future climate scenarios,EX_OFFTOPIC,no
+R03283,2025,Critical load exceedances for North America and Europe using an ensemble of models and an investigation of causes of environmental impact estimate variability: an AQMEII4 study,EX_SCOPE,no
+R00046,2014,Estimating spatial variation in Alberta forest biomass from a combination of forest inventory and remote sensing data,EX_OFFTOPIC,no
+R03485,2025,Remote sensing techniques to assess badlands dynamics: insights from a systematic review,EX_REVIEW,no
+R03246,2025,Investigation of Spatio-Temporal Simulation of Mining Subsidence and Its Determinants Utilizing the RF-CA Model,EX_OFFTOPIC,no
+R04076,2025,"Interpretable machine learning for flood susceptibility mapping in the metropolitan region of São Paulo, Southeast Brazil",EX_OFFTOPIC,no
+R00320,2018,An automated algorithm for mapping building impervious areas from airborne LiDAR point-cloud data for flood hydrology,EX_OFFTOPIC,no
+R00801,2020,Forecasting Spatio-Temporal Dynamics on the Land Surface Using Earth Observation Data—A Review,EX_REVIEW,no
+R02054,2023,The Spatial Analysis of Vegetation Cover and Permafrost Degradation for a Subarctic Palsa Mire Based on UAS Photogrammetry and GPR Data in the Kola Peninsula,EX_OFFTOPIC,no
+R03749,2025,Evaluating Flood Susceptibility in Coastal Regions of China Using Deep Learning Models and Multispectral Remote Sensing Data,EX_OFFTOPIC,no
+R02228,2023,Short-Term Inbound and Outbound Passenger Flow Prediction for New Metro Stations Based on Clustering and Deep Learning,EX_SCOPE,no
+R01116,2021,Geohazards Susceptibility Assessment along the Upper Indus Basin Using Four Machine Learning and Statistical Models,EX_OFFTOPIC,no
+R03465,2025,Urban Parking Demand Forecasting Using xLSTM-Informer Model,EX_SCOPE,no
+R02500,2024,The impact of human activities and climate change on the eco-hydrological processes in the Yangtze River basin,EX_OFFTOPIC,no
+R02729,2024,Improving model performance in mapping cropland soil organic matter using time-series remote sensing data,EX_OFFTOPIC,no
+R03438,2025,An XGBoost-SHAP framework for identifying key drivers of urban flooding and developing targeted mitigation strategies,EX_OFFTOPIC,no
+R03565,2025,Hydrological connectivity on watershed nitrogen transport processes: a review,EX_REVIEW,no
+R03927,2025,SFNet: Fusion of Spatial and Frequency-Domain Features for Remote Sensing Image Forgery Detection,EX_SCOPE,no
+R02173,2023,"Landslide susceptibility modelling in a part of Himachal Pradesh, India: An integrated method based on machine learning and geospatial techniques",EX_OFFTOPIC,no
+R03031,2024,Research Overview on Urban Heat Islands Driven by Computational Intelligence,EX_REVIEW,no
+R03148,2025,Time series predictions in unmonitored sites: a survey of machine learning techniques in water resources,EX_REVIEW,no
+R01852,2022,Frequency Analysis and Investigation of the Factors Affecting 100-yr Peak-Flood in Iran’s Watersheds,EX_REVIEW,no
+R01384,2021,Assessment of plant species distribution and diversity along a climatic gradient from Mediterranean woodlands to semi-arid shrublands,EX_OFFTOPIC,no
+R03869,2025,Can Proxy-Based Geospatial and Machine Learning Approaches Map Sewer Network Exposure to Groundwater Infiltration?,EX_OFFTOPIC,no
+R03116,2025,Land use/land cover (LULC) classification using hyperspectral images: a review,EX_REVIEW,no
+R03233,2025,Prediction and Impact Analysis of Soil Nitrogen and Salinity Under Reclaimed Water Irrigation: A Case Study,EX_OFFTOPIC,no
+R01381,2021,Evaluation of Random Forest Method in Landslide Susceptibility Mapping in Sadat Mahalleh Watershed of Sari,EX_OFFTOPIC,no
+R01240,2021,"Estimating PM2.5 concentration using the machine learning GA-SVM method to improve the land use regression model in Shaanxi, China",EX_SCOPE,no
+R03581,2025,Flood Risk Forecasting: An Innovative Approach with Machine Learning and Markov Chains Using LIDAR Data,EX_OFFTOPIC,no
+R03384,2025,Mapping landslide susceptibility and risk assessment on fragile ecosystem of Himalayan River basins,EX_OFFTOPIC,no
+R01665,2022,Enhanced streamflow simulations using nudging based optimization coupled with data-driven and hydrological models,EX_OFFTOPIC,no
+R02517,2024,Estimation of possible locations for green roofs and bioswales and analysis of the effect of their implementation on stormwater runoff control,EX_OFFTOPIC,no
+R03616,2025,Robust Prediction of Wildfire Spread in Australia,EX_OFFTOPIC,no
+R03941,2025,TS-SatFire: A Multi-Task Satellite Image Time-Series Dataset for Wildfire Detection and Prediction,EX_OFFTOPIC,no
+R00959,2020,A tree-based intelligence ensemble approach for spatial prediction of potential groundwater,EX_OFFTOPIC,no
+R03531,2025,Explainable artificial intelligence (XAI) for interpreting predictive models and key variables in flood susceptibility,EX_OFFTOPIC,no
+R02808,2024,Optimizing actual evapotranspiration simulation to identify evapotranspiration partitioning variations: A fusion of physical processes and machine learning techniques,EX_OFFTOPIC,no
+R00391,2019,Landslide Susceptibility Modeling Using Integrated Ensemble Weights of Evidence with Logistic Regression and Random Forest Models,EX_OFFTOPIC,no
+R02686,2024,Interpretation of Bayesian-optimized deep learning models for enhancing soil erosion susceptibility prediction and management: a case study of Eastern India,EX_OFFTOPIC,no
+R03494,2025,Machine learning approaches for mapping and predicting landslide-prone areas in São Sebastião (Southeast Brazil),EX_OFFTOPIC,no
+R02630,2024,European topsoil bulk density and organic carbon stock database (0–20&thinsp;cm) using machine-learning-based pedotransfer functions,EX_OFFTOPIC,no
+R01332,2021,Estimation of the All-Wave All-Sky Land Surface Daily Net Radiation at Mid-Low Latitudes from MODIS Data Based on ERA5 Constraints,EX_OFFTOPIC,no
+R03623,2025,Crop Yield Prediction: Data Structure and Ai-Powered Methods,EX_OFFTOPIC,no
+R01849,2022,A Novel Framework for Road Data Surveying Based on Deep-learning and GIS,EX_SCOPE,no
+R01600,2022,Influence of Spatial Resolution on Satellite-Based PM<sub>2.5</sub> Estimation: Implications for Health Assessment,EX_SCOPE,no
+R03311,2025,FloodCastBench: A Large-Scale Dataset and Foundation Models for Flood Modeling and Forecasting,EX_OFFTOPIC,no
+R01908,2023,Application of split-window algorithm to study urban heat island in Yazd county,EX_OFFTOPIC,no
+R02970,2024,Simulations of Microwave Land Surface Emissivity Using FengYun-3D Microwave Radiation Imager Data: A Case in the Tibetan Plateau,EX_OFFTOPIC,no
+R00130,2016,Integrating Global Satellite-Derived Data Products as a Pre-Analysis for Hydrological Modelling Studies: A Case Study for the Red River Basin,EX_OFFTOPIC,no
+R03259,2025,Geoinformatics and Machine Learning for Shoreline Change Monitoring: A 35-Year Analysis of Coastal Erosion in the Upper Gulf of Thailand,EX_OFFTOPIC,no
+R00274,2018,Hydrological Regime Monitoring and Mapping of the Zhalong Wetland through Integrating Time Series Radarsat-2 and Landsat Imagery,EX_OFFTOPIC,yes
+R03563,2025,Deep Learning-Based Spatial Prediction of Landslide Risk in Coastal Areas Using GIS and Multicriteria Decision Making: A DeepLabV3+ Approach,EX_OFFTOPIC,no
+R03684,2025,Assessing Model Trade-Offs in Agricultural Remote Sensing: A Review of Machine Learning and Deep Learning Approaches Using Almond Crop Mapping,EX_REVIEW,no
+R02333,2023,"A machine learning-based approach to predict groundwater nitrate susceptibility using field measurements and hydrogeological variables in the Nonsan Stream Watershed, South Korea",EX_OFFTOPIC,no
+R02696,2024,Classification optimization of geological hazard susceptibility evaluation factors based on AIFFC algorithm,EX_OFFTOPIC,no
+R00819,2020,"Random Forest-Based Landslide Susceptibility Mapping in Coastal Regions of Artvin, Turkey",EX_OFFTOPIC,no
+R02656,2024,Flood Potential Modeling in Zarineh Rood Watershed Using Artificial Intelligence Models,EX_OFFTOPIC,no
+R00014,2012,Multivariate and Multiscale Data Assimilation in Terrestrial Systems: A Review,EX_REVIEW,no
+R03955,2025,"Reimagining soil stewardship in the anthropocene: Nature-Positive pathways, pedological perspectives, and land use innovations for soil health and security",EX_REVIEW,no
+R03289,2025,Cyclone surge inundation susceptibility assessment in Bangladesh coast through geospatial techniques and machine learning algorithms: a comparative study between an island and a mangrove protected area,EX_OFFTOPIC,no
+R02090,2023,"Exploration and Comparison of the Effect of Conventional and Advanced Modeling Algorithms on Landslide Susceptibility Prediction: A Case Study from Yadong Country, Tibet",EX_OFFTOPIC,no
+R03705,2025,Flood Susceptibility Mapping in Ghare Ghom watershed,EX_OFFTOPIC,no
+R03833,2025,Spectral indicator development using excitation–emission matrix fluorescence and deep learning for quantifying organic pollution in mixed land-use watersheds,EX_SCOPE,no
+R04220,2021,"Zonation of Landslide Susceptibility in Ruijin, Jiangxi, China.",EX_OFFTOPIC,no
+R03948,2025,Wildfire Prediction in British Columbia Using Machine Learning and Deep Learning Models: A Data-Driven Framework,EX_OFFTOPIC,no
+R03496,2025,A Robust Multispectral Reconstruction Network from RGB Images Trained by Diverse Satellite Data and Application in Classification and Detection Tasks,EX_SCOPE,no
+R03527,2025,"Machine Learning Prediction of Tritium‐Helium Groundwater Ages in the Central Valley, California, USA",EX_OFFTOPIC,no
+R01811,2022,Active Actions in the Extraction of Urban Objects for Information Quality and Knowledge Recommendation with Machine Learning,EX_SCOPE,yes
+R03925,2025,Monitoring Wildfire Risk with a Near-Real-Time Live Fuel Moisture Content System: A Review and Roadmap for Operational Application in New Zealand,EX_REVIEW,no
+R00880,2020,An Assessment of the Hydrological Trends Using Synergistic Approaches of Remote Sensing and Model Evaluations over Global Arid and Semi-Arid Regions,EX_OFFTOPIC,no
+R04084,2025,Using a dynamic arithmetic optimization approach to improve ridgelet neural network performance in remote sensing scene classification,EX_OFFTOPIC,no
+R01983,2023,Differentiating Fire Regimes and Their Biophysical Drivers in Central Portugal,EX_SCOPE,no
+R00731,2020,A global terrestrial ecosystem respiration dataset (2001-2010) estimated with MODIS land surface temperature and vegetation indices,EX_SCOPE,no
+R01219,2021,"Advances in Amazonian Peatland Discrimination With Multi-Temporal PALSAR Refines Estimates of Peatland Distribution, C Stocks and Deforestation",EX_REVIEW,yes
+R01793,2022,"Mapping groundwater potential zones in Kanchanaburi Province, Thailand by integrating of analytic hierarchy process, frequency ratio, and random forest",EX_OFFTOPIC,no
+R03576,2025,The elephant in the room: Comparison of Species Distribution Models for human-elephant conflict risk mapping,EX_OFFTOPIC,no
+R01978,2023,"Spatial pattern evolution and prediction scenario of habitat quality in typical fragile ecological region, China: A case study of the Yellow River floodplain area",EX_OFFTOPIC,no
+R00250,2018,"Assessment of the effects of training data selection on the landslide susceptibility mapping: a comparison between support vector machine (SVM), logistic regression (LR) and artificial neural networks (ANN)",EX_OFFTOPIC,no
+R03860,2025,A spatiotemporal fusion algorithm based on Fourier transform is developed to generate daily surface soil moisture with 20 m spatial resolution,EX_OFFTOPIC,no
+R03959,2025,Mapping malaria risk in India between 2019 and 2023: a tool for the public to track malaria,EX_SCOPE,no
+R01217,2021,Extraction Method of Island buildings in Remote Sensing Images Based on Improved DeepLabv3plus Algorithm,EX_SCOPE,yes
+R03587,2025,Multi-dimensional Exposure Characteristics and Health Benefits Differentiation of Green Spaces within Community Life Circle,EX_SCOPE,no
+R01744,2022,Dual-Branch Fusion of Convolutional Neural Network and Graph Convolutional Network for PolSAR Image Classification,EX_SCOPE,yes
+R02606,2024,Future groundwater potential mapping using machine learning algorithms and climate change scenarios in Bangladesh,EX_OFFTOPIC,no
+R02482,2024,Fast hybrid methods for modeling landslide susceptibility in Ardal County,EX_OFFTOPIC,no
+R03109,2024,Effects of Different Classification Methods on Regional Landslide Susceptibility Zonation,EX_OFFTOPIC,no
+R01787,2022,Geological Hazards Susceptibility Evaluation Based on GA‐BPNN: A Case Study of Xingye County,EX_OFFTOPIC,no
+R01104,2021,CILEA-NET: Curriculum-Based Incremental Learning Framework for Remote Sensing Image Classification,EX_SCOPE,no
+R02465,2024,"Assessing Sentinel-2, Sentinel-1, and ALOS-2 PALSAR-2 Data for Large-Scale Wildfire-Burned Area Mapping: Insights from the 2017–2019 Canada Wildfires",EX_OFFTOPIC,no
+R00652,2020,Land-Use Land-Cover Classification by Machine Learning Classifiers for Satellite Observations—A Review,EX_REVIEW,no
+R02088,2023,Actual evapotranspiration by machine learning and remote sensing without the thermal spectrum.,EX_OFFTOPIC,no
+R03807,2025,Rapid‐Mapping Maximum Water Depth Map of Urban Flood Using a Highly Adaptable Machine Learning Based Model,EX_OFFTOPIC,no
+R02355,2023,"Mapping Multi-Depth Soil Salinity Using Remote Sensing-Enabled Machine Learning in the Yellow River Delta, China",EX_OFFTOPIC,no
+R00821,2020,Modeling Spatial Flood using Novel Ensemble Artificial Intelligence Approaches in Northern Iran,EX_OFFTOPIC,no
+R02287,2023,Intelligent learning algorithms integrated with feature engineering for sustainable groundwater salinization modelling: Eastern Province of Saudi Arabia,EX_OFFTOPIC,no
+R02587,2024,CNN-BiLSTM: A Novel Deep Learning Model for Near-Real-Time Daily Wildfire Spread Prediction,EX_OFFTOPIC,no

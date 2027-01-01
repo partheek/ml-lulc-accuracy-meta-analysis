@@ -1,0 +1,11 @@
+study_id,article_id,dataset_id,contrast,oa1,oa2,n_val,k1,k2
+26,R03694,"Rupnagar district, Punjab, India",DL_vs_ML,93.015,86.5,2000,2,3
+56,R04163,"Changxing County Zhejiang, Sentinel-2 2021 sample pool",DL_vs_ML,94.242,89.31,3134,4,1
+68,R01187,"South Province New Caledonia, SPOT6 1.5 m (5 AOIs, held-out test image)",DL_vs_ML,61.45,51.56,5921358,1,1
+71,R02086,UAV orthomosaic corn/rice/water (spatially separate test image),DL_vs_ML,92.813,71.12,75706686,3,1
+73,R00657,"Bome County SE Tibet, Landsat 1990/2000/2007/2016",DL_vs_ML,94.66,95.36,711,1,2
+80,R01065,"Open-pit mining area, ZY-3 TMS, China",DL_vs_ML,94.665,91.77,10000,2,1
+98,R01632,"Southeastern Australia 25 m Landsat 8 geomedian, nine-class land cover",DL_vs_ML,79.0,73.1,16000000,1,1
+99,R00760,"Urumqi and Bosten farmlands Xinjiang, Landsat TM cultivated land",DL_vs_ML,91.46,76.13,56885248,3,1
+100,R02398,AIRSAR Flevoland PolSAR (15 classes),DL_vs_ML,97.12,92.41,47189,4,1
+121,R00776,"Shanghai (Sentinel-2) plus London, New York, Paris, Seoul, Tokyo",DL_vs_ML,80.445,76.94,156682,2,1

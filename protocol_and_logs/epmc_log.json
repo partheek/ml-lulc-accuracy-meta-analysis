@@ -1,0 +1,6 @@
+{
+ "run_date": "2026-10-29T13:18:55.420510Z",
+ "query": "(TITLE_ABS:(\"land use\" OR \"land cover\" OR \"LULC\" OR \"urban growth\" OR \"land use change\" OR \"LUCC\") AND TITLE_ABS:(\"machine learning\" OR \"deep learning\" OR \"random forest\" OR \"support vector machine\" OR \"convolutional neural network\" OR \"CNN\" OR \"LSTM\" OR \"ensemble\" OR \"transfer learning\") AND TITLE_ABS:(\"prediction\" OR \"forecasting\" OR \"classification\" OR \"mapping\" OR \"simulation\")) AND OPEN_ACCESS:y AND PUB_YEAR:[2000 TO 2025] AND (SRC:MED OR SRC:PMC)",
+ "hitCount": 439,
+ "retrieved": 439
+}
